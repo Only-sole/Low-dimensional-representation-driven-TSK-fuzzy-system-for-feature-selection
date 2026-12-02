@@ -1,5 +1,5 @@
 # Low-Dimensional Representation-Driven TSK Fuzzy System for Feature Selection
-If the code was helpful to you, please cite this article.
+If the code was helpful to you, please cite this article. We gratefully acknowledge [Professor Mingjie Cai](https://hnu-mingjiecai.github.io/) for his valuable contributions to this project.
 
 @ARTICLE{TFS,
     author={Liu, Qiong and Cai, Mingjie and Li, Qingguo},
